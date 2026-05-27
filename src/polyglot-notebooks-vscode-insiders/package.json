@@ -762,7 +762,7 @@
     "rollup": "2.60.1",
     "rollup-plugin-typescript2": "0.31.1",
     "source-map-support": "0.5.21",
-    "tmp": "0.2.1",
+    "tmp": "0.2.5",
     "typescript": "4.4.4",
     "vscode-test": "1.6.1"
   },
