@@ -747,7 +747,7 @@
     "@types/uuid": "8.3.0",
     "@typescript-eslint/eslint-plugin": "5.3.0",
     "@typescript-eslint/parser": "5.3.0",
-    "@vscode/vsce": "2.16.0",
+    "@vscode/vsce": "3.9.2",
     "chai": "4.2.0",
     "chai-as-promised": "7.1.1",
     "chai-fs": "2.0.0",
